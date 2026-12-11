@@ -10,7 +10,6 @@ requires-python = ">=3.14"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "requests>=2.34.2",
-    "websocket-client",
 ]
 
 [tool.pytest.ini_options]
